@@ -1,0 +1,15 @@
+Process,Stage,Route,Energy_MWh,Electricity_Grid_CO2_kg_per_MWh,Water_m3,CO2_kg_direct,Waste_tons,Recyclable_tons,Transport_km,Transport_Mode,Recycled_Content_%,Product_Lifetime_yrs,Recovery_Rate_%
+Mining,Extraction,Conventional,2000,650,500,0,120,30,120,Diesel,5,10,20
+Smelting,Processing,Conventional,2500,650,800,0,150,40,80,Coal,5,10,20
+Refining,Processing,Conventional,900,650,300,0,50,10,40,Grid,5,10,20
+Casting,Manufacturing,Conventional,600,650,150,0,25,5,20,Grid,5,10,20
+Use Phase,Use,Conventional,0,650,0,0,0,0,0,NA,5,10,20
+EoL Collection,End-of-Life,Conventional,100,650,60,0,30,15,50,Diesel,5,10,20
+Recycling Plant,End-of-Life,Conventional,0,650,0,0,0,0,0,NA,5,10,20
+Mining,Extraction,Circular,1200,200,350,0,90,40,120,EV,45,15,70
+Smelting (Elec.),Processing,Circular,1600,200,500,0,90,60,80,Grid,45,15,70
+Refining,Processing,Circular,700,200,220,0,40,18,40,Grid,45,15,70
+Casting,Manufacturing,Circular,500,200,120,0,20,9,20,Grid,45,15,70
+Use Phase,Use,Circular,0,200,0,0,0,0,0,NA,45,15,70
+EoL Collection,End-of-Life,Circular,120,200,40,0,30,25,50,EV,45,15,70
+Recycling Plant,End-of-Life,Circular,400,200,180,0,20,18,0,NA,45,15,70

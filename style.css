@@ -1,0 +1,61 @@
+.stApp {
+    /* height: 100vh; */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Keeps background fixed when scrolling */
+    animation: slideshow 8s infinite; /* 30 seconds per cycle, repeats infinitely */
+    color: white; /* Ensure text is readable against dark images */
+    font-family: 'Inter', sans-serif;
+}
+
+/* Ensure all elements inside the main content area are translucent or clear */
+.main > div {
+    background: rgba(10, 10, 20, 0.7); /* Dark, translucent background for content card */
+    padding: 2rem;
+    border-radius: 12px;
+}
+
+/* Keyframes define the background image sequence */
+@keyframes slideshow {
+    /* Image 1: 0% to 30% (1 seconds transition, 3 seconds display) */
+    0% {
+        /* Use a dark gradient overlay for better text readability */
+        background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://tse2.mm.bing.net/th/id/OIP.P7oXI_Eb0jKSrPLCbujJLAHaEK?pid=Api&P=0&h=180');
+        opacity: 1;
+    }
+    30% {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://tse2.mm.bing.net/th/id/OIP.P7oXI_Eb0jKSrPLCbujJLAHaEK?pid=Api&P=0&h=180');
+        opacity: 1;
+    }
+
+    /* Image 2: 33% to 63% */
+    33% {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://modaai.com/wp-content/uploads/2022/05/iStock-939202014-scaled.jpg');
+    }
+    63% {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://modaai.com/wp-content/uploads/2022/05/iStock-939202014-scaled.jpg');
+    }
+
+    /* Image 3: 66% to 96% */
+    66% {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://mosizolyator.com/files/nodus_items/0006/3362/attaches/9572.jpg');
+    }
+    96% {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://mosizolyator.com/files/nodus_items/0006/3362/attaches/9572.jpg');
+    }
+
+    /* Loop back */
+    100% {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://tse2.mm.bing.net/th/id/OIP.P7oXI_Eb0jKSrPLCbujJLAHaEK?pid=Api&P=0&h=180');
+    }
+}
+
+/* Adjusting header/sidebar colors for visibility */
+[data-testid="stHeader"] {
+    background: rgba(10, 10, 20, 0.7);
+    color: white;
+}
+[data-testid="stSidebar"] {
+    background: rgba(10, 10, 20, 0.8);
+    color: white;
+}
